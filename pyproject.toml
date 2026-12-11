@@ -33,7 +33,7 @@ test = [
     "pyparsing>=3.3.3",
     "pytest>=9.0.3",
     "pytest-cov>=7.1.0",
-    "pytest-xdist>=3.8.0",
+    "pytest-xdist>=3.9.0",
 ]
 lint = ["ruff>=0.17.7"]
 typing = ["ty>=0.0.115", "types-lxml-multi-subclass>=2026.2.16"]
